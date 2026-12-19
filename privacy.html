@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ghost Lap: конфиденциальность, privacy</title>
+<title>Phantom Lap: конфиденциальность, privacy</title>
 <style>
 :root{color-scheme:light dark;--paper:#fff8ec;--ink:#1e2440;--soft:#59607d;--line:#e4dccb;--link:#a34a00;--mark:#ffb23e}
 @media (prefers-color-scheme:dark){:root{--paper:#171c33;--ink:#fff4e0;--soft:#b3b9d3;--line:#343f74;--link:#ffb23e}}
@@ -26,46 +26,94 @@ a{color:var(--link)}
 </style>
 </head>
 <body>
-<header><div><a class="game" href="index.html">GHOST LAP</a>
+<header><div><a class="game" href="index.html">PHANTOM LAP</a>
 <nav><a href="#ru">Русский</a><a href="#en" lang="en">English</a><a href="support.html">Помощь / Support</a></nav></div></header>
 <main>
 <section id="ru" lang="ru">
 <h1>Политика конфиденциальности</h1>
-<p class="date">Действует с 17 декабря 2026</p>
-<p><strong>Ghost Lap не собирает данные о тебе.</strong> В игре нет аккаунта, рекламы, аналитики, слежки и покупок. Она работает без интернета.</p>
+<p class="date">Действует с 19 декабря 2026 г.</p>
+<p><strong>Коротко.</strong> Играть можно без интернета и без аккаунта. Пока общая таблица включена (так с первого запуска, выключается в профиле), на наш сервер уходят твои заезды, случайный номер игрока, страна App Store твоего телефона, выбранный аватар и ник, если ты его выбрал. Страну другие игроки видят флажком рядом с твоим именем. Имя, почту, телефон, контакты и геопозицию мы не берём. Рекламы, аналитики и слежки нет. Версии игры до 1.1 ничего не отправляют.</p>
+<h2>Что уходит на сервер</h2>
+<p>Таблица включена с первого запуска: игра создаёт для тебя профиль со случайным номером (без имени и почты) и отправляет:</p>
+<ul>
+<li>лучшие заезды: время и запись того, когда и какие кнопки были нажаты, раскраску машины и версию игры;</li>
+<li>страну App Store твоего телефона, две буквы, например KZ. Она хранится вместе с каждым рекордом. Мы берём её из настроек App Store, а не по IP-адресу и не по геопозиции. Службы геолокации игра не использует;</li>
+<li>аватар, который ты выбрал: один из рисунков игры или флаг;</li>
+<li>ник, если ты его выбрал. Перед сохранением сервер проверяет, свободен ли он и нет ли в нём запрещённых слов;</li>
+<li>если ты вошёл с Apple: отпечаток твоего номера у Apple. По нему мы узнаём тебя на другом телефоне, но сам номер из него не получить. Имя и почту мы у Apple не запрашиваем;</li>
+<li>с каждым запросом: номер версии игры. Чтобы понять, какая сборка прислала заезд.</li>
+</ul>
+<p>Это нужно, чтобы показать места, дать другим гонку с твоим призраком и проверить, что заезд настоящий: сервер проезжает его ещё раз. Об этом игра говорит при первом запуске. Не хочешь участвовать: выключи общую таблицу в профиле (кнопка с твоим именем на главном экране), и с этого момента игра ничего не отправляет.</p>
+<h2>Что видят другие игроки</h2>
+<p>Ник или «Гость» с номером, аватар, флаг страны App Store (последней, которую прислал твой телефон), место, время, очки и твой призрак с раскраской машины. Вкладка «Страна» показывает игроков с той же страной App Store, что у тебя.</p>
+<h2>Жалобы на ники</h2>
+<p>На любой ник можно пожаловаться, а любого игрока можно скрыть у себя в телефоне. Если ты пожаловался, мы храним, на какой заезд и от кого пришла жалоба, пока её не разберём. Ник, на который пожаловались несколько игроков, до проверки показывается как «Гость» с номером.</p>
+<h2>Ключ</h2>
+<p>Чтобы узнать тебя, игра хранит случайный ключ в защищённом хранилище телефона. Если у тебя включена Связка ключей iCloud, Apple перенесёт его на твой новый телефон.</p>
+<h2>Адрес в сети</h2>
+<p>Сервер видит IP-адрес, когда телефон к нему обращается, и держит его в памяти только для защиты от перегрузки. Мы его не записываем.</p>
+<h2>Где и сколько</h2>
+<p>Сервер стоит в Германии (Франкфурт), у DigitalOcean. Профиль хранится, пока ты его не удалишь. Если ты не заходил три года, мы удалим его сами. Резервные копии живут 30 дней.</p>
+<h2>Как выключить, забрать и удалить</h2>
+<p>Всё в профиле (кнопка с твоим именем на главном экране или Настройки, «Профиль»): выключатель «Общая таблица» останавливает отправку, «Мои данные» отдаёт тебе всё, что есть о тебе на сервере, «Удалить профиль» сразу стирает с сервера профиль, ник, места, заезды и призраки. Если ты входил с Apple, при удалении мы отзываем и связь с Apple. Ник после удаления месяц никому не достаётся. То же можно попросить письмом.</p>
 <h2>Что хранится на твоём телефоне</h2>
-<ul><li>времена, медали, призраки и повторы твоих заездов;</li><li>настройки игры.</li></ul>
-<p>Мы этих данных не видим и никому их не передаём. Если удалить игру, они удалятся вместе с ней. Копия может остаться в резервной копии твоего телефона, которую делаешь ты сам по правилам Apple.</p>
-<h2>Ссылки</h2>
-<p>В настройках игры есть две ссылки: на эту страницу и на страницу помощи. Они открываются в браузере. Тогда сервер, на котором лежат страницы, видит обычные данные о заходе, например IP-адрес, как у любого сайта. На страницах нет счётчиков, рекламы и файлов cookie от нас.</p>
-<h2>Apple</h2>
-<p>Игру ты загружаешь из App Store, и Apple обрабатывает данные по <a href="https://www.apple.com/legal/privacy/">своей политике</a>. Если в настройках телефона ты разрешил делиться данными с разработчиками, Apple может показать нам обезличенную статистику и отчёты о сбоях. Мы смотрим их только для того, чтобы исправлять ошибки.</p>
+<p>Времена, медали, призраки и повторы твоих заездов, настройки игры. Если удалить игру, они удалятся вместе с ней.</p>
+<h2>Кому мы передаём</h2>
+<p>Никому, кроме DigitalOcean, на чьей машине работает сервер. Вход проводит Apple по своим правилам. Мы ничего не продаём.</p>
+<h2>Apple и ссылки</h2>
+<p>Игру ты загружаешь из App Store, и Apple обрабатывает данные по <a href="https://www.apple.com/legal/privacy/">своей политике</a>. Если в настройках телефона ты разрешил делиться данными с разработчиками, Apple может показать нам отчёты о сбоях. Ссылки в настройках открываются в браузере; на этих страницах нет счётчиков, рекламы и файлов cookie от нас.</p>
 <h2>Если ты нам напишешь</h2>
 <p>Мы получим твой адрес и текст письма, ответим и не используем их ни для чего другого. Попроси удалить переписку, и мы удалим.</p>
 <h2>Дети</h2>
-<p>Игра подходит для любого возраста. Данные не собираются ни у кого, у детей тоже.</p>
+<p>Игра не предназначена специально для детей, её возрастной рейтинг 13+. Если твой ребёнок создал профиль, напиши нам, и мы его удалим.</p>
+<h2>Твои права</h2>
+<p>Если ты живёшь в ЕС, ты можешь получить свои данные, исправить, удалить, возразить и пожаловаться в надзорный орган своей страны.</p>
 <h2>Если что-то изменится</h2>
-<p>Если в новой версии появится функция, которой нужны данные, эта страница обновится раньше, чем выйдет версия.</p>
+<p>Если новая версия будет отправлять что-то ещё, эта страница обновится раньше, чем выйдет версия.</p>
 <h2>Кто отвечает</h2>
 <p>Grigoriy Chubey, <a href="mailto:savelyplayandhelp@gmail.com">savelyplayandhelp@gmail.com</a></p>
 </section>
 <section id="en" lang="en">
 <h1>Privacy policy</h1>
-<p class="date">In effect since 17 December 2026</p>
-<p><strong>Ghost Lap does not collect any data about you.</strong> The game has no account, no ads, no analytics, no tracking and no purchases. It works without the internet.</p>
+<p class="date">In effect since December 19, 2026</p>
+<p><strong>In short.</strong> You can play without the internet and without an account. While the world board is on (it is from the first launch; switch it off in your profile), your runs, a random player number, the App Store country of your phone, the avatar you picked and your nickname, if you choose one, go to our server. Other players see the country as a flag next to your name. We do not take your name, e-mail, phone number, contacts or location. No ads, no analytics, no tracking. Versions of the game before 1.1 send nothing.</p>
+<h2>What goes to the server</h2>
+<p>The world board is on from the first launch: the game creates a profile with a random number (no name, no e-mail) and sends:</p>
+<ul>
+<li>your best runs: the time and a recording of which controls were pressed and when, the livery of your car and the version of the game;</li>
+<li>the App Store country of your phone, two letters such as KZ. It is stored with each record. We take it from the App Store settings, not from your IP address or your location. The game does not use Location Services;</li>
+<li>the avatar you picked: one of the game's drawings or a flag;</li>
+<li>your nickname, if you choose one. Before saving it the server checks that it is free and has no banned words in it;</li>
+<li>if you sign in with Apple: a fingerprint of your Apple user number. It lets us recognise you on another phone, but the number cannot be read from it. We do not ask Apple for your name or e-mail;</li>
+<li>with every request: the version number of the game, so we know which build sent a run.</li>
+</ul>
+<p>We need this to show places, to let others race your ghost, and to check that a run is real: the server drives it again. The game tells you so at the first launch. If you do not want to take part, switch the world board off in your profile (the button with your name on the main screen); from then on the game sends nothing.</p>
+<h2>What other players see</h2>
+<p>Your nickname, or “Guest” and a number, your avatar, the flag of your App Store country (the last one your phone sent), your place, time and points, and your ghost with the livery of your car. The Country tab shows the players whose App Store country is the same as yours.</p>
+<h2>Reports on nicknames</h2>
+<p>Any nickname can be reported, and any player can be hidden on your own phone. If you report a nickname, we keep which run was reported and by whom until we have looked at it. A nickname reported by several players is shown as “Guest” and a number until it is checked.</p>
+<h2>The key</h2>
+<p>To recognise you the game keeps a random key in the phone's secure storage. If you use iCloud Keychain, Apple carries it to your new phone.</p>
+<h2>Network address</h2>
+<p>The server sees your IP address while your phone talks to it and keeps it in memory only to protect itself from overload. We do not write it down.</p>
+<h2>Where and how long</h2>
+<p>The server is in Germany (Frankfurt), at DigitalOcean. Your profile is kept until you delete it. If you have not played for three years, we delete it ourselves. Backups live for 30 days.</p>
+<h2>Switching off, taking along, deleting</h2>
+<p>All in your profile (the button with your name on the main screen, or Settings, Profile): the World board switch stops sending, “My data” gives you everything the server has about you, “Delete profile” erases your profile, nickname, places, runs and ghosts from the server at once. If you signed in with Apple, deleting also revokes the link with Apple. For a month after that nobody else can take your nickname. You can also ask by e-mail.</p>
 <h2>What is kept on your phone</h2>
-<ul><li>times, medals, ghosts and replays of your runs;</li><li>the settings of the game.</li></ul>
-<p>We do not see this data and do not pass it on to anybody. If you delete the game, it is deleted too. A copy may remain in a backup of your phone, which you make yourself under Apple's rules.</p>
-<h2>Links</h2>
-<p>The settings of the game have two links: to this page and to the support page. They open in the browser. The server that holds the pages then sees the usual data of a visit, such as an IP address, as with any website. The pages have no counters, no ads and no cookies of ours.</p>
-<h2>Apple</h2>
-<p>You download the game from the App Store, and Apple handles data under <a href="https://www.apple.com/legal/privacy/">its own policy</a>. If you have allowed your phone to share data with app developers, Apple may show us anonymous statistics and crash reports. We only use them to fix errors.</p>
+<p>Times, medals, ghosts and replays of your runs, the settings of the game. If you delete the game, they are deleted too.</p>
+<h2>Who gets it</h2>
+<p>Nobody except DigitalOcean, whose machine runs the server. Apple handles its sign-in under its own rules. We sell nothing.</p>
+<h2>Apple and links</h2>
+<p>You download the game from the App Store, and Apple handles data under <a href="https://www.apple.com/legal/privacy/">its own policy</a>. If you have allowed your phone to share data with app developers, Apple may show us crash reports. The links in the settings open in the browser; these pages have no counters, no ads and no cookies of ours.</p>
 <h2>If you write to us</h2>
 <p>We receive your address and your message, we answer, and we use them for nothing else. Ask us to delete the correspondence, and we will.</p>
 <h2>Children</h2>
-<p>The game suits all ages. No data is collected from anybody, children included.</p>
+<p>The game is not made specially for children; its age rating is 13+. If your child has created a profile, write to us and we will delete it.</p>
+<h2>Your rights</h2>
+<p>If you live in the EU you can get, correct and delete your data, object, and complain to the authority of your country.</p>
 <h2>If something changes</h2>
-<p>If a new version gets a feature that needs data, this page will be updated before that version comes out.</p>
+<p>If a new version sends anything more, this page will be updated before that version comes out.</p>
 <h2>Who is responsible</h2>
 <p>Grigoriy Chubey, <a href="mailto:savelyplayandhelp@gmail.com">savelyplayandhelp@gmail.com</a></p>
 </section>
